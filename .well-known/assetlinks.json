@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rithanandfriends.app",
+      "sha256_cert_fingerprints": [
+        "4E:F3:DA:DC:97:83:B6:9D:93:30:A6:39:A1:85:DE:E1:A5:12:FA:58:7E:59:38:2E:6A:E5:B4:B5:18:26:8F:69",
+        "41:9B:1E:F5:30:8A:CC:03:10:7A:55:36:71:76:A0:02:F8:42:1E:48:B9:AB:91:B4:99:9B:AE:B5:DA:C3:E9:48"
+      ]
+    }
+  }
+]
